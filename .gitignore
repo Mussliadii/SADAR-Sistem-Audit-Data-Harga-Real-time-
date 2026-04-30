@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (keep structure, ignore content)
+data/raw/*
+data/processed/*
+data/marketplace_prices/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/marketplace_prices/.gitkeep
+
+# Cache
+.cache/
+*.cache
+cache.json
+
+# Logs
+*.log
+logs/
+
+# Azure secrets
+azure/config.json
+azure/*.key
+azure/*.secret
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Gemini
+.gemini/
